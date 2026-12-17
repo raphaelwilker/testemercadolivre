@@ -31,7 +31,7 @@
         	
             scope.showList = true;
 
-            serverDataProvider.searchProduct(scope.itemSearch, function(data){
+            serverDataProvider.searchProduct(scope.itemToSearch, function(data){
               
                 scope.items = [];
                 scope.list = data;
